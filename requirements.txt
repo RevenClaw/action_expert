@@ -1,0 +1,25 @@
+# Simulation env (Python 3.8). Versions follow openpi's examples/libero/requirements.txt.
+# Torch is CPU-only: LIBERO only uses it to load saved start states.
+numpy==1.22.4
+mujoco==3.2.3
+robosuite==1.4.1
+numba==0.53.1
+llvmlite==0.36.0
+scipy==1.10.1
+opencv-python==4.6.0.66
+matplotlib==3.5.3
+pillow==10.4.0
+imageio==2.35.1
+imageio-ffmpeg==0.5.1
+pyopengl==3.1.7
+pyyaml==6.0.2
+tqdm==4.67.1
+bddl==1.0.1
+future==0.18.2
+easydict==1.9
+cloudpickle==2.1.0
+gym==0.25.2
+pytest==8.3.4
+websockets==13.1
+# Also needed, from this project's own openpi copy (see README):
+#   pip install -e third_party/openpi/packages/openpi-client

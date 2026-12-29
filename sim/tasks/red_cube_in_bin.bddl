@@ -1,0 +1,44 @@
+(define (problem Cube_Bin_Tabletop)
+  (:domain robosuite)
+  (:language Pick up the red cube and place it in the bin)
+    (:regions
+      (cube_region
+          (:target main_table)
+          (:ranges (
+              (-0.10 -0.16 -0.02 -0.08)
+            )
+          )
+      )
+      (bin_region
+          (:target main_table)
+          (:ranges (
+              (-0.03 0.14 0.03 0.20)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    main_table - table
+  )
+
+  (:objects
+    red_cube_1 - red_cube
+    open_bin_1 - open_bin
+  )
+
+  (:obj_of_interest
+    red_cube_1
+    open_bin_1
+  )
+
+  (:init
+    (On red_cube_1 main_table_cube_region)
+    (On open_bin_1 main_table_bin_region)
+  )
+
+  (:goal
+    (And (In red_cube_1 open_bin_1))
+  )
+
+)

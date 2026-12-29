@@ -1,0 +1,14 @@
+<mujoco model="red_cube">
+  <!-- 4 cm cube, about 50 g -->
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="col" type="box" size="0.02 0.02 0.02" density="800" friction="1.0 0.05 0.001" solref="0.004 1" solimp="0.95 0.99 0.001" condim="4" group="0" rgba="0 0 0 0"/>
+        <geom name="vis" type="box" size="0.02 0.02 0.02" mass="0" contype="0" conaffinity="0" group="1" rgba="0.80 0.08 0.08 1"/>
+      </body>
+      <site name="bottom_site" pos="0 0 -0.02" size="0.005" rgba="0 0 0 0"/>
+      <site name="top_site" pos="0 0 0.02" size="0.005" rgba="0 0 0 0"/>
+      <site name="horizontal_radius_site" pos="0.02 0.02 0" size="0.005" rgba="0 0 0 0"/>
+    </body>
+  </worldbody>
+</mujoco>
